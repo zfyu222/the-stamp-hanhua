@@ -1,0 +1,3 @@
+# Localization mappings, workflow reports, and formal CSVs verify byte hashes.
+*.csv -text
+*.json -text

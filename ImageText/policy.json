@@ -1,0 +1,13 @@
+{
+  "script": "latin",
+  "negative_samples": 20,
+  "weak_samples": 10,
+  "seed": 42,
+  "images": {
+    "sharedassets1.assets-61.png": {"known_text": true, "risks": ["art"]},
+    "sharedassets1.assets-82.png": {"known_text": true, "risks": ["art"]},
+    "sharedassets0.assets-3.png": {"known_text": true, "risks": ["art"]},
+    "sharedassets1.assets-46.png": {"risks": ["tiny"]},
+    "sharedassets1.assets-74.png": {"risks": ["tiny"]}
+  }
+}

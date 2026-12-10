@@ -1,0 +1,1004 @@
+{
+  "schema": 2,
+  "csv_sha256": "bded428712941d84bc228019870a6172d80f2a6a92ec80d3fe494a36fb43e571",
+  "records": 21,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "0856b748af2452f821ef2a8637a667103edf8d94e5dd55d278dc58af2ad6e6ca",
+      "region_id": "confirmed-0856b748af2452f8-0",
+      "box": [
+        84.0,
+        233.12,
+        923.0,
+        323.36
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets-3.png",
+          "file_sha256": "cab750eec848d41dca6c0642cb0948a5e53638b73111086377e3416e11ff9775",
+          "image_id": "0856b748af2452f821ef2a8637a667103edf8d94e5dd55d278dc58af2ad6e6ca",
+          "width": 1000,
+          "height": 376,
+          "provenance": {
+            "asset": "sharedassets0.assets",
+            "path_id": 3,
+            "texture_name": "Nimavoha-logga"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "圆形标志下方可读的开发商署名。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\f63ba7e30df8793b3dec4daff4a49cfd6cbc27e6a1e086b0a8efd58d87b863e1\\2.png",
+        "package_hash": "b65bfd9c78d9eea68ca1f619ff76295317cb27596ac34241f9da1059c74094e0"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-0",
+      "box": [
+        96.0,
+        118.958,
+        149.0,
+        131.85
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-1",
+      "box": [
+        342.0,
+        99.034,
+        377.0,
+        111.926
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-2",
+      "box": [
+        319.0,
+        130.092,
+        391.0,
+        144.156
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-3",
+      "box": [
+        417.0,
+        137.124,
+        467.0,
+        151.188
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-4",
+      "box": [
+        373.0,
+        175.8,
+        396.0,
+        189.278
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-5",
+      "box": [
+        344.0,
+        199.24,
+        372.0,
+        209.788
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-6",
+      "box": [
+        272.0,
+        260.77,
+        313.0,
+        277.178
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-7",
+      "box": [
+        336.0,
+        251.98,
+        424.0,
+        268.974
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-8",
+      "box": [
+        350.0,
+        393.206,
+        405.0,
+        407.27
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-9",
+      "box": [
+        278.0,
+        424.264,
+        313.0,
+        435.984
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-10",
+      "box": [
+        278.0,
+        465.87,
+        306.0,
+        478.176
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-11",
+      "box": [
+        310.0,
+        516.852,
+        387.0,
+        532.088
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-12",
+      "box": [
+        546.0,
+        103.136,
+        573.0,
+        116.028
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-13",
+      "box": [
+        603.0,
+        84.97,
+        647.0,
+        99.034
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-14",
+      "box": [
+        582.0,
+        144.156,
+        653.0,
+        158.806
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-15",
+      "box": [
+        661.0,
+        141.812,
+        694.0,
+        158.22
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-16",
+      "box": [
+        608.0,
+        266.044,
+        680.0,
+        281.28
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-17",
+      "box": [
+        520.0,
+        430.71,
+        566.0,
+        445.946
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-18",
+      "box": [
+        600.0,
+        417.232,
+        674.0,
+        430.124
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-19",
+      "box": [
+        574.0,
+        518.024,
+        623.0,
+        536.19
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-20",
+      "box": [
+        784.0,
+        137.71,
+        890.0,
+        152.946
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-21",
+      "box": [
+        763.0,
+        247.292,
+        825.0,
+        260.184
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-22",
+      "box": [
+        850.0,
+        260.77,
+        917.0,
+        274.834
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-23",
+      "box": [
+        949.0,
+        267.216,
+        993.0,
+        284.21
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-24",
+      "box": [
+        791.0,
+        345.74,
+        834.0,
+        356.874
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-25",
+      "box": [
+        765.0,
+        427.78,
+        831.0,
+        441.844
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+      "region_id": "confirmed-febdb248dc3a5578-26",
+      "box": [
+        846.0,
+        410.786,
+        925.0,
+        424.85
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-46.png",
+          "file_sha256": "5b785f9e18c9dbb0ce63fd9340df341e40debefdce77ca076085c4bcbea2e029",
+          "image_id": "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991",
+          "width": 1000,
+          "height": 586,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 46,
+            "texture_name": "floorPlan4"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "手写楼层图可辨认房间、设施及屋顶标签。尺寸标注、单字母图例和少数无法可靠辨认的极小字样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\4dc275218a590a3d38fc6f2eb3ff7799f449b520ba32671a2b94fca975d59afe\\1.png",
+        "package_hash": "cad1f71dfc65c89b93d87543e62d80c843085ef0fdcf08e2e24a9e56e36e220c"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "43c3d093e471341f3692a1b57516b718ceb7b33a4fbcece6e20d7db036824b9b",
+      "region_id": "confirmed-43c3d093e471341f-0",
+      "box": [
+        57.6,
+        385.2,
+        824.32,
+        663.12
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-61.png",
+          "file_sha256": "95dce03b3b9788403ad460ab6758a813b4a22e50c2e3b23bc4a660b2ce93b587",
+          "image_id": "43c3d093e471341f3692a1b57516b718ceb7b33a4fbcece6e20d7db036824b9b",
+          "width": 1280,
+          "height": 720,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 61,
+            "texture_name": "libraryLogo2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "圆形符号左下方的 THE 与下方的 STAMP 组成同一标题。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\f63ba7e30df8793b3dec4daff4a49cfd6cbc27e6a1e086b0a8efd58d87b863e1\\5.png",
+        "package_hash": "b65bfd9c78d9eea68ca1f619ff76295317cb27596ac34241f9da1059c74094e0"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "6d4ff4a88c6fbc3dbab707ab6e1fd849f8d96553c2405794aa36ecadde62f535",
+      "region_id": "confirmed-6d4ff4a88c6fbc3d-0",
+      "box": [
+        35.728,
+        134.14,
+        574.728,
+        214.977
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets-82.png",
+          "file_sha256": "7ef1927c8cf4d6a3c8e9380d9663e2bfc365e029cd86138a0ed8f59e00e5b062",
+          "image_id": "6d4ff4a88c6fbc3dbab707ab6e1fd849f8d96553c2405794aa36ecadde62f535",
+          "width": 616,
+          "height": 353,
+          "provenance": {
+            "asset": "sharedassets1.assets",
+            "path_id": 82,
+            "texture_name": "mainCapsule_616x353_1_corrected"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "白框内的全大写 PSYCHOLOG 是联动宣传作品原名。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\f63ba7e30df8793b3dec4daff4a49cfd6cbc27e6a1e086b0a8efd58d87b863e1\\20.png",
+        "package_hash": "b65bfd9c78d9eea68ca1f619ff76295317cb27596ac34241f9da1059c74094e0"
+      }
+    }
+  ],
+  "scan_hash": "e079be83bb35a9aa370cb86021fe0b574c7cc51379c3237ecfaeed69d45e6a22",
+  "plan_hash": "5ca079397a0ed6588a4ccf18d6c1a95701c33f87faf6a64839a16fa6643b2e6b",
+  "unresolved_image_ids": [
+    "febdb248dc3a55786ea38876c22bc92a816df0256d9453c04aeb26bfe946b991"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}
