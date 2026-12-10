@@ -108,6 +108,9 @@ def main():
         raise ValueError("Release config does not match the tested Steam build")
     if config["version"] != shared.next_version(PROJECT / "Dispatch", config["chinese_name"]):
         raise ValueError("Release version does not match the next Dispatch version")
+    changelog = shared.previous_changelog(PROJECT / "Dispatch", config["chinese_name"], config["version"])
+    if changelog and not config.get("changes"):
+        raise ValueError("An update requires release notes")
     zip_name = f'{config["chinese_name"]}_子非鱼汉化{config["version"]}.zip'
     archive = opts.output / zip_name
     staged = opts.output / "Files"
@@ -191,7 +194,7 @@ def main():
             "feedback_name": config.get("feedback_name"),
             "changes": config.get("changes", "首次发布"),
         })
-        guide_text = shared.make_guide(guide, config["version"], "")
+        guide_text = shared.make_guide(guide, config["version"], changelog)
         if config.get("feedback_disabled") is True:
             guide_text = guide_text.replace("\n下载与反馈\n", "\n下载\n", 1)
         (staged / "补丁说明.txt").write_text(guide_text, encoding="utf-8-sig")

@@ -14,6 +14,10 @@
 
 [下载汉化补丁与玩家说明](https://github.com/zfyu222/the-stamp-hanhua/releases/)
 
+## v1.1 排版修复
+
+谜题提示与信件正文采用带边距的字号自适应。布局规则见 [场景排版脚本](Scripts/scene_layout.py)，从 v1.0 覆盖升级可通过 [隔离回放脚本](Scripts/verify_release_delta.py) 的 `--previous-zip` 复查。
+
 ## 开发资料
 
 - [正式文本译文](the-stamp_text_translated.csv)、[字段映射](the-stamp_text.mapping.json)及[场景上下文](the-stamp_text.context.json)。

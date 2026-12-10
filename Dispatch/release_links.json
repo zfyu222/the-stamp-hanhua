@@ -1,6 +1,6 @@
 {
   "launch_mode": "original_exe",
-  "version": "1.0",
+  "version": "1.1",
   "repository": "zfyu222/the-stamp-hanhua",
   "download_url": "https://github.com/zfyu222/the-stamp-hanhua/releases/",
   "chinese_name": "印记",
@@ -19,5 +19,6 @@
   "upgrade": "覆盖解压新版补丁后，双击“安装汉化.cmd”。",
   "uninstall": "双击“卸载汉化.cmd”。",
   "coverage": "简体中文菜单、剧情、文档和界面，以及标题与楼层图中的部分贴图文字。",
-  "feedback_disabled": true
+  "feedback_disabled": true,
+  "changes": "修复屋顶等印章谜题提示与图标重叠、文森特来信等长文档越过边框的问题。"
 }

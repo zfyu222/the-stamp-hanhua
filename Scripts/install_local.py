@@ -42,7 +42,7 @@ def replace_file(source, target, expected):
         temporary.unlink(missing_ok=True)
 
 
-def update(game, payload, backup, restore):
+def update(game, payload, backup, restore, previous_payload=None):
     game = game.resolve(strict=True)
     payload = payload.resolve(strict=True)
     backup = backup.resolve()
@@ -52,6 +52,14 @@ def update(game, payload, backup, restore):
     manifest = json.loads((payload / 'install-manifest.json').read_text(encoding='utf-8'))
     if set(manifest) != {path.as_posix() for path in GAME_FILES}:
         raise ValueError('Unexpected installation file list')
+    previous = {}
+    if previous_payload is not None:
+        previous_payload = previous_payload.resolve(strict=True)
+        if previous_payload == game or game in previous_payload.parents:
+            raise ValueError('Previous payload must be stored outside the game')
+        previous = json.loads((previous_payload / 'install-manifest.json').read_text(encoding='utf-8'))
+        if set(previous) != set(manifest):
+            raise ValueError('Previous installation file list differs')
     check_not_running()
     lock = game / '.the-stamp-localization.lock'
     with lock.open('x'):
@@ -67,7 +75,12 @@ def update(game, payload, backup, restore):
             original = backup / relative
             localized = payload / relative
             current = hash_file(target)
-            if current not in (entry[desired_key], entry[current_key]):
+            older = previous.get(relative.as_posix())
+            is_previous = (older and older['original'] == entry['original']
+                           and current == older['localized'] and current != entry['localized'])
+            if is_previous and hash_file(previous_payload / relative) != current:
+                raise ValueError(f'Previous rollback payload changed: {relative}')
+            if current not in (entry[desired_key], entry[current_key]) and not is_previous:
                 raise ValueError(f'Unexpected current file version: {relative}')
             if hash_file(localized) != entry['localized']:
                 raise ValueError(f'Localized payload changed: {relative}')
@@ -78,6 +91,8 @@ def update(game, payload, backup, restore):
                 raise ValueError(f'Original backup missing or changed: {relative}')
             if current != entry[desired_key]:
                 forward, reverse = (original, localized) if restore else (localized, original)
+                if is_previous:
+                    reverse = previous_payload / relative
                 pending.append((target, forward, entry[desired_key], reverse, current))
         check_not_running()
         updated = []
@@ -105,5 +120,6 @@ if __name__ == '__main__':
     parser.add_argument('--payload', type=Path, required=True)
     parser.add_argument('--backup', type=Path, required=True)
     parser.add_argument('--restore', action='store_true')
+    parser.add_argument('--previous-payload', type=Path)
     args = parser.parse_args()
-    update(args.game, args.payload, args.backup, args.restore)
+    update(args.game, args.payload, args.backup, args.restore, args.previous_payload)

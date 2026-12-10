@@ -26,6 +26,7 @@ def main():
     parser.add_argument("--zip", type=Path, required=True)
     parser.add_argument("--exe", type=Path, required=True)
     parser.add_argument("--originals", type=Path, required=True)
+    parser.add_argument("--previous-zip", type=Path)
     parser.add_argument("--temp-parent", type=Path)
     args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix="The Stamp 汉化 测试 ", dir=args.temp_parent) as temp:
@@ -73,6 +74,22 @@ def main():
             return run.stdout
 
         check_game("source_sha256")
+        if args.previous_zip:
+            with zipfile.ZipFile(args.previous_zip) as previous:
+                require(previous.testzip() is None and set(previous.namelist()) == set(members),
+                        "Unexpected previous-release members")
+                previous_files = json.loads(previous.read("PATCH_MANIFEST.json"))["files"]
+                previous.extractall(game)
+            action("install")
+            require(all(digest(game / row["path"]) == row["sha256"] for row in previous_files),
+                    "Previous release did not install its expected payload")
+            with zipfile.ZipFile(args.zip) as package:
+                package.extractall(game)
+            action("install")
+            check_game("sha256")
+            action("uninstall")
+            check_game("source_sha256")
+            print("Verified actual previous ZIP install, overlay upgrade, and original restoration.")
         action("install")
         check_game("sha256")
         before = [(game / row["path"]).stat().st_mtime_ns for row in files]

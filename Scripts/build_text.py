@@ -10,6 +10,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 from extract import DISPLAY_FIELDS, MANAGED_LITERALS, PROJECT, ROOT, load_game, scene_occurrences
+from scene_layout import apply_layout
 from workflow_resource_occurrences import project_resolutions
 
 FONT_FILE = ROOT / 'Tools/Fonts/NotoSC/NotoSerifSC-variable.ttf'
@@ -78,6 +79,7 @@ def build(game, out):
         translated_text = resolver.resolve(f'Assembly-CSharp.dll#{type_name}/literal-{i}', literal)
         literals.append({'source': literal, 'target': translated_text})
     resolver.finish()
+    apply_layout(env, changed=changed)
     binary = font_bytes(resolver.targets)
     text_fields = {field for fields in DISPLAY_FIELDS.values() for field in fields}
     for (name, path_id), data in changed.items():
