@@ -148,7 +148,7 @@ def main():
                 raise ValueError(f"Delta did not reconstruct the tested asset: {rel}")
             restored.unlink()
             deltas.append((row, delta))
-        staged.mkdir()
+        staged.mkdir(parents=True)
         for row, delta in deltas:
             rel = row["path"]
             target = staged / "汉化文件" / f"{rel}.vcdiff"
