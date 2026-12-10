@@ -1,0 +1,23 @@
+{
+  "launch_mode": "original_exe",
+  "version": "1.0",
+  "repository": "zfyu222/the-stamp-hanhua",
+  "download_url": "https://github.com/zfyu222/the-stamp-hanhua/releases/",
+  "chinese_name": "印记",
+  "english_name": "The Stamp",
+  "release_date": "2026-12-10",
+  "steam_url": "https://store.steampowered.com/app/3079840/",
+  "mirror_url": "https://pan.baidu.com/s/55rIONCAgjKDghjH_iH8_hw",
+  "share_name": "the-stamp",
+  "steam_app_id": 3079840,
+  "exe": "The Stamp.exe",
+  "exe_sha256": "269297301420a5f33797aca3c2edc494c7dac43c8885abc09aba65bd11f73c68",
+  "game_version": "18229823",
+  "platform": "Steam Windows",
+  "introduction": "这是一款洛夫克拉夫特风格的文字恐怖冒险游戏。应老友文森特之邀，你踏进他的旧宅，翻找被遗落的文件，从记忆中拼出线索，再通过辨识、排序和操作符号解开谜题，查清他的研究究竟引来了什么。",
+  "install": "解压到 The Stamp.exe 所在的文件夹，双击“安装汉化.cmd”，随后从 Steam 启动游戏。",
+  "upgrade": "覆盖解压新版补丁后，双击“安装汉化.cmd”。",
+  "uninstall": "双击“卸载汉化.cmd”。",
+  "coverage": "简体中文菜单、剧情、文档和界面，以及标题与楼层图中的部分贴图文字。",
+  "feedback_disabled": true
+}

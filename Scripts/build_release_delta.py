@@ -90,6 +90,7 @@ def main():
     parser.add_argument("--deltas", type=Path, required=True)
     parser.add_argument("--xdelta-zip", type=Path, required=True)
     parser.add_argument("--license", type=Path, required=True)
+    parser.add_argument("--font-license", type=Path, required=True)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--output", type=Path, default=PROJECT / "Dispatch")
     opts = parser.parse_args()
@@ -110,8 +111,11 @@ def main():
     zip_name = f'{config["chinese_name"]}_子非鱼汉化{config["version"]}.zip'
     archive = opts.output / zip_name
     staged = opts.output / "Files"
-    if opts.output == PROJECT / "Dispatch" and not opts.dry_run and not all(config.get(key) for key in ("mirror_url", "share_name", "feedback_url", "feedback_name")):
-        raise ValueError("The formal ZIP requires the project’s mirror and feedback links")
+    if opts.output == PROJECT / "Dispatch" and not opts.dry_run:
+        if not all(config.get(key) for key in ("mirror_url", "share_name")):
+            raise ValueError("The formal ZIP requires the project’s mirror link")
+        if config.get("feedback_disabled") is not True and not all(config.get(key) for key in ("feedback_url", "feedback_name")):
+            raise ValueError("The formal ZIP requires the project’s feedback link or explicit opt-out")
     if archive.exists() or staged.exists():
         raise FileExistsError("Keep the existing Dispatch staging directory and release intact")
     for row in rows:
@@ -161,6 +165,7 @@ def main():
         helper.mkdir()
         shutil.copyfile(decoder, helper / decoder.name)
         shutil.copyfile(opts.license, helper / "xdelta-LICENSE.txt")
+        shutil.copyfile(opts.font_license, helper / "NotoSerifSC-OFL.txt")
         (helper / "xdelta-NOTICE.txt").write_text(
             f"Xdelta 3.2.2. Copyright (C) Joshua MacDonald. Apache License 2.0.\n{UPSTREAM}\n",
             encoding="utf-8")
@@ -178,10 +183,18 @@ def main():
                 'if errorlevel 1 echo 操作失败，请查看上方提示。\npause\n', encoding="utf-8", newline="\r\n")
         auxiliary = [{"path": path.relative_to(staged).as_posix(), "sha256": sha(path), "size": path.stat().st_size}
                      for path in sorted([*helper.iterdir(), *staged.glob("*.cmd")])]
-        guide = argparse.Namespace(**config, title=f'[子非鱼Ai汉化]《{config["chinese_name"]}》/《{config["english_name"]}》',
-                                   download_url=f'https://github.com/{config["repository"]}/releases/',
-                                   feedback_url=config.get("feedback_url"), feedback_name=config.get("feedback_name"))
-        (staged / "补丁说明.txt").write_text(shared.make_guide(guide, config["version"], ""), encoding="utf-8-sig")
+        guide = argparse.Namespace(**{
+            **config,
+            "title": f'[子非鱼Ai汉化]《{config["chinese_name"]}》/《{config["english_name"]}》',
+            "download_url": f'https://github.com/{config["repository"]}/releases/',
+            "feedback_url": config.get("feedback_url"),
+            "feedback_name": config.get("feedback_name"),
+            "changes": config.get("changes", "首次发布"),
+        })
+        guide_text = shared.make_guide(guide, config["version"], "")
+        if config.get("feedback_disabled") is True:
+            guide_text = guide_text.replace("\n下载与反馈\n", "\n下载\n", 1)
+        (staged / "补丁说明.txt").write_text(guide_text, encoding="utf-8-sig")
         manifest = {"archive": zip_name, "created": config["release_date"], "version": config["version"],
                     "files": files, "auxiliary": auxiliary, "install_mode": "vcdiff"}
         save_json(staged / "PATCH_MANIFEST.json", manifest)
